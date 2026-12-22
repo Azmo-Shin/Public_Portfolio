@@ -118,7 +118,7 @@
 <tr>
 <td width="44" align="center">13</td>
 <td width="190"><a href="13_news_desk_agent_video_pipeline/">Slack 소식 데스크</a></td>
-<td>애매한 기사는 버리지 않고 <b>"확인 필요"로 표시만</b>, 영상은 템플릿 대신 코드 생성 + 검수 2단 + 독립 점검 10종</td>
+<td>애매한 기사는 버리지 않고 <b>"확인 필요"로 표시만</b>, 영상은 템플릿 대신 코드 생성 + 검수 2단 + 자동 점검 30여 항목</td>
 </tr>
 </table>
 

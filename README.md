@@ -12,7 +12,7 @@
 공공기관 분석 PL로 정책 데이터 과제를 수행했고, 이후 외식 프랜차이즈 본사에서 <b>수집 → 데이터마트 → 모델링 → 검증 → 풀스택 BI 배포</b>까지 직접 구축해 현업 4개 팀이 쓰는 분석을 운영하고 있습니다.
 </p>
 
-> **TL;DR (EN)** — Applied data scientist (6+ yrs: public-sector analytics PL → F&B franchise HQ). This repo shows *how* I decide: 11 anonymized case studies (problem → data → process → method → code → validation & limits) plus runnable demos on synthetic data. Company data, brand names and business figures (sales, store counts) are excluded; model metrics are reported with their evaluation setup.
+> **TL;DR (EN)** — Applied data scientist (6+ yrs: public-sector analytics PL → F&B franchise HQ). This repo shows *how* I decide: 13 anonymized case studies (problem → data → process → method → code → validation & limits) plus runnable demos on synthetic data. Company data, brand names and business figures (sales, store counts) are excluded; model metrics are reported with their evaluation setup.
 
 ## 프로젝트
 
@@ -39,6 +39,10 @@
 </tr>
 <tr>
 <td><a href="11_platform_crowding_regression/"><img src="assets/card_11.svg" width="100%" alt="11 승강장 혼잡도 예측 (공공)"></a></td>
+<td><a href="12_weekly_demand_forecast_ensemble/"><img src="assets/card_12.svg" width="100%" alt="12 점포×주 발주·매출 예측 앙상블"></a></td>
+</tr>
+<tr>
+<td><a href="13_news_desk_agent_video_pipeline/"><img src="assets/card_13.svg" width="100%" alt="13 Slack 소식 데스크 자동화"></a></td>
 <td><a href="demos/"><img src="assets/card_demos.svg" width="100%" alt="실행 예제 · 글"></a></td>
 </tr>
 </table>
@@ -106,9 +110,19 @@
 <td width="190"><a href="11_platform_crowding_regression/">승강장 혼잡도 예측</a><br><sub>(공공)</sub></td>
 <td>노선 전체 하나가 아니라 <b>역 × 방향마다</b> 모델, 가장 최근 1주를 별도 검증</td>
 </tr>
+<tr>
+<td width="44" align="center">12</td>
+<td width="190"><a href="12_weekly_demand_forecast_ensemble/">발주·매출 주간 예측</a></td>
+<td>모델을 고르는 <b>판정 기준을 결과 전에 고정</b>(조건 5개 · 잠가 둔 기간 · 부트스트랩), 1등 설정 대신 상위 3개 평균, 재예측 채점 고정</td>
+</tr>
+<tr>
+<td width="44" align="center">13</td>
+<td width="190"><a href="13_news_desk_agent_video_pipeline/">Slack 소식 데스크</a></td>
+<td>애매한 기사는 버리지 않고 <b>"확인 필요"로 표시만</b>, 영상은 템플릿 대신 코드 생성 + 검수 2단 + 독립 점검 10종</td>
+</tr>
 </table>
 
-01~07·09·10은 외식 프랜차이즈 본사 실무, 11은 공공기관 의뢰 과제, 08은 개인 프로젝트입니다.
+01~07·09·10·12·13은 외식 프랜차이즈 본사 실무, 11은 공공기관 의뢰 과제, 08은 개인 프로젝트입니다.
 
 ## 실행해 보기 — [`demos/`](demos/)
 
